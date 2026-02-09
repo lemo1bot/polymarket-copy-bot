@@ -1,0 +1,12 @@
+# Files to exclude from git
+.env
+*.pyc
+__pycache__/
+*.log
+trade_history.json
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/

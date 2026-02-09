@@ -1,0 +1,21 @@
+monitoring:
+  lookback_window: 300
+  poll_interval: 30
+risk_management:
+  blacklist_markets: []
+  max_concurrent_positions: 20
+  min_liquidity: 1000
+trader_selection:
+  categories:
+  - all
+  max_traders: 10
+  min_positions: 50
+  min_win_rate: 100
+  refresh_interval: 3600
+trading:
+  enabled: false
+  fixed_amount: 10
+  max_daily_spend: 500
+  max_position_size: 100
+  percentage_of_balance: 5
+  position_sizing: fixed
